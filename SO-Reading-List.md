@@ -11,3 +11,6 @@
 - **Everything is Workable**   _Diane Hamilton_
 
 📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚
+***
+
+[Return to Overview](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview)
