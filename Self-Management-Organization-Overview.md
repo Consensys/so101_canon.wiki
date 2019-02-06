@@ -11,7 +11,7 @@ Welcome to the so101_canon wiki!
 
 # Topics
 ### [Accountability & Roles](https://github.com/sprrtely/so101_canon/wiki/SO101:-Accountability)
-### [Building Our Capacity To Collaborate]
+### [Building Our Capacity To Collaborate](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaboration)
 ### [Decision Making]
 ### [Conflict Resolution]
 
