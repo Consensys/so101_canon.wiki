@@ -10,9 +10,9 @@ Welcome to the so101_canon wiki!
 ***
 
 # Frameworks
-* Agile
-* Holacracy
-* Sociocracy
+* [Agile](http://agilemethodology.org/)
+* [Holacracy](https://www.holacracy.org/)
+* [Sociocracy](https://sociocracy30.org/)
 * [Teal Organizations](http://www.reinventingorganizationswiki.com/Teal_Organizations) 
 
 ***
