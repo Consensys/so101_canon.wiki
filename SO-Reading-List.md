@@ -1,3 +1,5 @@
+📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚
+
 - **Reinventing Organizations**   _Frederic Laloux_
 - **Freedom and Accountability at Work**   _Peter Block_
 - **An Everyone Culture**   _Robert Kegan_
@@ -7,3 +9,5 @@
   _Susan Basterfield and Anthony Cabraal_
 - **Stewardship**   _Peter Block_
 - **Everything is Workable**   _Diane Hamilton_
+
+📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚📚
