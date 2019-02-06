@@ -10,14 +10,16 @@ Welcome to the so101_canon wiki!
 [(Podcast) History of Top-Down Hierarchy](http://leadermorphosis.co/ep-22-chuck-blakeman-on-rehumanising-organisations)
 
 # Topics
-1. Accountability & Roles
+1. [Accountability & Roles](https://github.com/sprrtely/so101_canon.wiki.git)
 1. Building Our Capacity To Collaborate
 1. Decision Making
 1. Conflict Resolution
 
 # Self Organized Leaders
 * [Enspiral](https://enspiral.com/)
-* [Greater Than](https://medium.com/greater-than)
+* [Greater Than](https://www.greaterthan.works/)
+* [Leadwise Academy](https://academy.leadwise.co)
+* [Percolab](http://www.percolab.com/en/self-management-roles-and-process-design/)
 * [Morningstar](https://hbr.org/2011/12/first-lets-fire-all-the-managers)
 * [Zappos](https://www.zapposinsights.com/about/holacracy)
 * [3Box](https://medium.com/3box/3box-culture-a-team-community-and-company-595004959b61)
