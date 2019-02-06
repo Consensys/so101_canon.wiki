@@ -18,4 +18,4 @@
 
 ***
 
-[Return to home screen](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview)
+[Return to Wiki homepage](https://github.com/sprrtely/so101_canon/wiki/)
