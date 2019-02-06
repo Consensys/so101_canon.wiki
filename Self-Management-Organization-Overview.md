@@ -25,4 +25,5 @@ Welcome to the so101_canon wiki!
 * [3Box](https://medium.com/3box/3box-culture-a-team-community-and-company-595004959b61)
 
 # Resources
-* [Reading List]
+* [Reading List](https://github.com/sprrtely/so101_canon/wiki/SO-Reading-List)
+* 
