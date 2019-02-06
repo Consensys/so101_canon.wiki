@@ -5,7 +5,7 @@ Welcome to the so101_canon wiki!
 ### [Accountability & Roles](https://github.com/sprrtely/so101_canon/wiki/SO101:-Accountability)
 ### [Building Our Capacity To Collaborate](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaboration)
 ### [Decision Making](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaborative-Decision-Making)
-### [Conflict Resolution]
+### Conflict Resolution
 
 # Self Organizing Leaders
 * [Enspiral](https://enspiral.com/)
