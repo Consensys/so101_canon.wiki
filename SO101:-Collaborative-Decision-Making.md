@@ -5,3 +5,10 @@
 * [Use a Consent-Based Decision Making Model to Avoid Inaction and Groupthink](https://medium.nobl.io/use-a-consent-based-decision-making-model-to-avoid-inaction-and-groupthink-6ac2179e20cb) *Bud Caddell*, NOBL
 * [Reinventing Organizations Wiki](http://www.reinventingorganizationswiki.com/Decision_Making)
 * [Holacracy's Integrative Decision Making Process](https://medium.com/org-hacking/holacracys-integrative-decision-making-process-f750d4b82abc) *Itamar Goldminz*, Org Hacking
+
+
+
+
+***
+
+[Return to Overview](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview)
