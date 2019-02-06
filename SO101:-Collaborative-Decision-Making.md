@@ -2,6 +2,6 @@
 
 * [How we make decentralized decisions](https://blog.gini.net/how-we-make-decentralized-decisions-ccd2de61b8b2) *Manuel Küblböck*, Gini
 * [Rebellious Practices: Make Better Decisions with the Advice Process](https://corporate-rebels.com/advice-process/) *Corporate Rebels*
-* [Use a Consent-Based Decision Making Model to Avoid Inaction and Groupthink](https://medium.nobl.io/use-a-consent-based-decision-making-model-to-avoid-inaction-and-groupthink-6ac2179e    20cb) *Bud Caddell*, NOBL
+* [Use a Consent-Based Decision Making Model to Avoid Inaction and Groupthink](https://medium.nobl.io/use-a-consent-based-decision-making-model-to-avoid-inaction-and-groupthink-6ac2179e20cb) *Bud Caddell*, NOBL
 * [Reinventing Organizations Wiki](http://www.reinventingorganizationswiki.com/Decision_Making)
 * [Holacracy's Integrative Decision Making Process](https://medium.com/org-hacking/holacracys-integrative-decision-making-process-f750d4b82abc) *Itamar Goldminz*, Org Hacking
