@@ -1,0 +1,10 @@
+_Familiarize yourself with vocabulary and words commonly communicated in this space_<br>
+<br>
+**Accountability**: <br>
+**Role**: <br>
+**Agile**: <br>
+**Holacracy**:<br>
+**Sociocracy**:
+**Teal Organizations**: This paradigm views the organization as an independent force with its own purpose, and not merely as a vehicle for achieving management's objectives. Assigned positions and job descriptions are replaced with a multiplicity of roles, often self-selected and fluid. People’s actions are guided not by orders from someone up the chain of command but by ‘listening’ to the organization’s purpose. [more information here](http://www.reinventingorganizationswiki.com/Teal_Organizations)<br>
+**Child-Parent Paradigm**:<br>
+**Adult-Adult Paradigm**:<br>
