@@ -1,4 +1,7 @@
 # Overview
+_what it is_
+
+
 * [Self-Organizing 101](https://journal.leadwise.co/self-organizing-101-26c283900d79) *Lisa Gill*, Leadwise
 * [What Are Self-Organising Teams?](https://www.infoq.com/articles/what-are-self-organising-teams) *Peter Hundermark and Sigi Kaltenecker*, InfoQ
 * [The Importance of Being Intentional](https://medium.com/the-ready/the-biggest-obstacle-to-the-future-of-work-caf7a3151619) *Aaron Dignan*, The Ready
