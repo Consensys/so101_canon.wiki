@@ -3,7 +3,7 @@
 - **An Everyone Culture**  _Robert Kegan_
 - **Dialog: The Art of Thinking Together**  _William Isaacs_
 - **Reinventing Scale-Ups: Radical Ideas for Growing Companies**  _Lowe Marsh, Susan Basterfield, and Travis Marsh_
-- **[Better Work Together: How the power of community can transform your business]**(www.betterworktogether.co) 
+- **[Better Work Together: How the power of community can transform your business](www.betterworktogether.co)** 
  _Susan Basterfield and Anthony Cabraal_
 - **Stewardship**  _Peter Block_
 - **Everything is Workable**  _Diane Hamilton_
