@@ -6,8 +6,8 @@
 * [Holacracy's Integrative Decision Making Process](https://medium.com/org-hacking/holacracys-integrative-decision-making-process-f750d4b82abc) *Itamar Goldminz*, Org Hacking
 
 ## Processes
-* [Rebellious Practices: Make Better Decisions with the Advice Process](https://corporate-rebels.com/advice-process/) *Corporate Rebels*
-* [Generative Decision Making](https://medium.com/percolab-droplets/generative-decision-making-process-cf0b131c5ac4)
+* [Rebellious Practices: Make Better Decisions with the Advice Process](https://corporate-rebels.com/advice-process/) _Corporate Rebels_
+* [Generative Decision Making](https://medium.com/percolab-droplets/generative-decision-making-process-cf0b131c5ac4) _Percolab_
 
 
 
