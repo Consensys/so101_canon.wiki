@@ -26,4 +26,4 @@ Welcome to the so101_canon wiki!
 
 # Resources
 * [Reading List](https://github.com/sprrtely/so101_canon/wiki/SO-Reading-List)
-* 
+  * [Reinventing Organizations Wiki](http://www.reinventingorganizationswiki.com)
