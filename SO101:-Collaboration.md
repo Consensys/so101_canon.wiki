@@ -10,3 +10,8 @@
 
 ## Listening & Communication
 * [Four Levels of Listening](https://www.youtube.com/watch?v=eLfXpRkVZaI) *Otto Scharmer*
+
+
+***
+
+[Return to Overview](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview)
