@@ -7,6 +7,16 @@ Welcome to the so101_canon wiki!
 ### [Decision Making](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaborative-Decision-Making)
 ### Conflict Resolution
 
+***
+
+# Frameworks
+* Agile
+* Holacracy
+* Sociocracy
+* [Teal Organizations](http://www.reinventingorganizationswiki.com/Teal_Organizations) 
+
+***
+
 # Self Organizing Leaders
 * [Enspiral](https://enspiral.com/)
 * [Greater Than](https://www.greaterthan.works/)
