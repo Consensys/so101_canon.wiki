@@ -15,7 +15,7 @@ Welcome to the so101_canon wiki!
 ### [Decision Making]
 ### [Conflict Resolution]
 
-# Self Organized Leaders
+# Self Organizing Leaders
 * [Enspiral](https://enspiral.com/)
 * [Greater Than](https://www.greaterthan.works/)
 * [Leadwise Academy](https://academy.leadwise.co)
