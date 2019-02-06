@@ -1,7 +1,7 @@
 Welcome to the so101_canon wiki!
 
 # Topics
-### [Overview](https://github.com/sprrtely/so101_canon/wiki/Self_Management_Organization_Overview)
+### [Overview](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview)
 ### [Accountability & Roles](https://github.com/sprrtely/so101_canon/wiki/SO101:-Accountability)
 ### [Building Our Capacity To Collaborate](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaboration)
 ### [Decision Making](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaborative-Decision-Making)
