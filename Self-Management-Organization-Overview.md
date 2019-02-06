@@ -6,3 +6,7 @@
 * [(TEDx) “Self-managed Teams: An Insider’s Story”](https://www.youtube.com/watch?v=oRBMfO8DC0A) *Helen Sanderson*
 * [The Self-management Hype: Aren’t We Just Reinventing the Wheel?](https://corporate-rebels.com/reinventing-the-wheel/) *Corporate Rebels*
 * [(Podcast) History of Top-Down Hierarchy](http://leadermorphosis.co/ep-22-chuck-blakeman-on-rehumanising-organisations) _Chuck Blakeman_
+
+***
+
+[Return to Wiki homepage](https://github.com/sprrtely/so101_canon/wiki/)
