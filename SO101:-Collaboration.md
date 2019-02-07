@@ -14,4 +14,4 @@
 
 ***
 
-[Return to Wiki homepage](https://github.com/sprrtely/so101_canon/wiki/)
+[Return to Wiki homepage](https://github.com/ConsenSys/so101_canon/wiki/)
