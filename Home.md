@@ -2,10 +2,10 @@ Welcome to the so101_canon wiki!
 
 # Topics
 ### [Overview](https://github.com/ConsenSys/so101_canon/wiki/Defining-Self-Organization)
-### [Accountability & Roles](https://github.com/ConsenSys/so101_canon/wiki/SO101:-Accountability)
-### [Building Our Capacity To Collaborate](https://github.com/ConsenSys/so101_canon/wiki/SO101:-Collaboration)
-### [Decision Making](https://github.com/ConsenSys/so101_canon/wiki/SO101:-Collaborative-Decision-Making)
-### Conflict Resolution
+### [Accountability & Roles](https://github.com/ConsenSys/so101_canon/wiki/%23accountability)
+### [Building Our Capacity To Collaborate](https://github.com/ConsenSys/so101_canon/wiki/%23collaboration)
+### [Decision Making](https://github.com/ConsenSys/so101_canon/wiki/%23decisionmaking)
+### #conflictres
 
 # Frameworks
 * [Agile](http://agilemethodology.org/)
