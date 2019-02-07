@@ -1,10 +1,10 @@
 Welcome to the so101_canon wiki!
 
 # Topics
-### [Overview](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview)
-### [Accountability & Roles](https://github.com/sprrtely/so101_canon/wiki/SO101:-Accountability)
-### [Building Our Capacity To Collaborate](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaboration)
-### [Decision Making](https://github.com/sprrtely/so101_canon/wiki/SO101:-Collaborative-Decision-Making)
+### [Overview](https://github.com/ConsenSys/so101_canon/wiki/Defining-Self-Organization)
+### [Accountability & Roles](https://github.com/ConsenSys/so101_canon/wiki/SO101:-Accountability)
+### [Building Our Capacity To Collaborate](https://github.com/ConsenSys/so101_canon/wiki/SO101:-Collaboration)
+### [Decision Making](https://github.com/ConsenSys/so101_canon/wiki/SO101:-Collaborative-Decision-Making)
 ### Conflict Resolution
 
 # Frameworks
@@ -23,6 +23,6 @@ Welcome to the so101_canon wiki!
 * [3Box](https://medium.com/3box/3box-culture-a-team-community-and-company-595004959b61)
 
 # Resources
-* [Terminology](https://github.com/sprrtely/so101_canon/wiki/Self-Organization-Terminology)
-* [Reading List](https://github.com/sprrtely/so101_canon/wiki/SO-Reading-List)
+* [Terminology](https://github.com/ConsenSys/so101_canon/wiki/Self-Organization-Terminology)
+* [Reading List](https://github.com/ConsenSys/so101_canon/wiki/SO-Reading-List)
   * [Reinventing Organizations Wiki](http://www.reinventingorganizationswiki.com)
