@@ -1,10 +1,10 @@
 Welcome to the so101_canon wiki!
 
 # Topics
-### [Overview](https://github.com/ConsenSys/so101_canon/wiki/%23learnSO)
-### [Accountability & Roles](https://github.com/ConsenSys/so101_canon/wiki/%23accountability)
-### [Building Our Capacity To Collaborate](https://github.com/ConsenSys/so101_canon/wiki/%23collaboration)
-### [Decision Making](https://github.com/ConsenSys/so101_canon/wiki/%23decisionmaking)
+### [#learnSO](https://github.com/ConsenSys/so101_canon/wiki/%23learnSO)
+### [#accountability](https://github.com/ConsenSys/so101_canon/wiki/%23accountability)
+### [#collaboration](https://github.com/ConsenSys/so101_canon/wiki/%23collaboration)
+### [#decisionmaking](https://github.com/ConsenSys/so101_canon/wiki/%23decisionmaking)
 ### #conflictres
 
 # Frameworks
