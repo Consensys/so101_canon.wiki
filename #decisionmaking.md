@@ -1,4 +1,4 @@
-# Decision Making
+# Collaborative Decision Making
 
 * [How we make decentralized decisions](https://blog.gini.net/how-we-make-decentralized-decisions-ccd2de61b8b2) *Manuel Küblböck*, Gini
 * [Use a Consent-Based Decision Making Model to Avoid Inaction and Groupthink](https://medium.nobl.io/use-a-consent-based-decision-making-model-to-avoid-inaction-and-groupthink-6ac2179e20cb) *Bud Caddell*, NOBL
