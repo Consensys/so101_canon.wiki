@@ -1,6 +1,4 @@
 # Overview
-_what it is_
-
 
 * [Self-Organizing 101](https://journal.leadwise.co/self-organizing-101-26c283900d79) *Lisa Gill*, Leadwise
 * [What Are Self-Organising Teams?](https://www.infoq.com/articles/what-are-self-organising-teams) *Peter Hundermark and Sigi Kaltenecker*, InfoQ
@@ -10,8 +8,8 @@ _what it is_
 * [The Self-management Hype: Aren’t We Just Reinventing the Wheel?](https://corporate-rebels.com/reinventing-the-wheel/) *Corporate Rebels*
 * [(Podcast) History of Top-Down Hierarchy](http://leadermorphosis.co/ep-22-chuck-blakeman-on-rehumanising-organisations) _Chuck Blakeman_
 
-### Terminology
-[#learnSO](https://github.com/ConsenSys/so101_canon/wiki/Self-Organization-Terminology)
+### Defining Self-Organization
+[Terminology](https://github.com/ConsenSys/so101_canon/wiki/Self-Organization-Terminology)
 ***
 
 [Return to Wiki homepage](https://github.com/ConsenSys/so101_canon/wiki/)
