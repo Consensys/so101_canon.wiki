@@ -20,5 +20,5 @@ _Familiarize yourself with vocabulary and words commonly communicated in this sp
 
 ***
 
-[Return to Overview](https://github.com/sprrtely/so101_canon/wiki/Self-Management-Organization-Overview) <br>
-[Return to Wiki homepage](https://github.com/sprrtely/so101_canon/wiki/)
+[Return to Overview](https://github.com/ConsenSys/so101_canon/wiki/Self-Management-Organization-Overview) <br>
+[Return to Wiki homepage](https://github.com/ConsenSys/so101_canon/wiki/)
