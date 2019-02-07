@@ -20,5 +20,5 @@ _Familiarize yourself with vocabulary and words commonly communicated in this sp
 
 ***
 
-[Return to Overview](https://github.com/ConsenSys/so101_canon/wiki/Defining-Self-Organization) <br>
+[Return to Overview](https://github.com/ConsenSys/so101_canon/wiki/%23learnSO) <br>
 [Return to Wiki homepage](https://github.com/ConsenSys/so101_canon/wiki/)
