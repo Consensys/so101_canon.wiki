@@ -16,6 +16,10 @@ _Familiarize yourself with vocabulary and words commonly communicated in this sp
 <br>
 **Adult-Adult Paradigm**: An Adult-Adult relationship exists between two individuals when one individual holds equal position in the power dynamic than the other. <br>
 <br>
+**Governance**:
+<br>
+**Stewardship**:
+<br>
 
 ***
 
