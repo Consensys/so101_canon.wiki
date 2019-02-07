@@ -1,7 +1,7 @@
 Welcome to the so101_canon wiki!
 
 # Topics
-### [Overview](https://github.com/ConsenSys/so101_canon/wiki/Defining-Self-Organization)
+### [Overview](https://github.com/ConsenSys/so101_canon/wiki/%23learnSO)
 ### [Accountability & Roles](https://github.com/ConsenSys/so101_canon/wiki/%23accountability)
 ### [Building Our Capacity To Collaborate](https://github.com/ConsenSys/so101_canon/wiki/%23collaboration)
 ### [Decision Making](https://github.com/ConsenSys/so101_canon/wiki/%23decisionmaking)
