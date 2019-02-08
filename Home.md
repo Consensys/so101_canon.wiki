@@ -5,6 +5,7 @@ Welcome to the so101_canon wiki!
 ### [#accountability](https://github.com/ConsenSys/so101_canon/wiki/%23accountability)
 ### [#collaboration](https://github.com/ConsenSys/so101_canon/wiki/%23collaboration)
 ### [#decisionmaking](https://github.com/ConsenSys/so101_canon/wiki/%23decisionmaking)
+### [#stewardship](https://github.com/ConsenSys/so101_canon/wiki/%23stewardship)
 ### #conflictres
 
 # Frameworks
